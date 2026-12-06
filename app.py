@@ -85,6 +85,5 @@ st.divider()
 
 st.caption(
     "ANN model developed for geotechnical strain prediction. "
-    "Predictions should be interpreted within the range of the "
-    "experimental data used to train the model."
+    
 )
